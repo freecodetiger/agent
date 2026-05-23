@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 应用层学习笔记</title>
+    <link rel="stylesheet" href="./assets/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="文档目录">
+        <header class="brand">
+          <a href="#0" class="brand-link" aria-label="返回专栏首页">
+            <span class="brand-full">AI 应用层</span>
+            <span class="brand-mark">AI</span>
+            <small>20 篇极简阅读页</small>
+          </a>
+          <button id="sidebarToggle" class="sidebar-toggle" type="button" aria-label="收起边栏" aria-pressed="false">
+            <span aria-hidden="true">‹</span>
+          </button>
+        </header>
+
+        <label class="search">
+          <span class="sr-only">搜索文档</span>
+          <input id="searchInput" type="search" placeholder="搜索标题" autocomplete="off" />
+        </label>
+
+        <nav id="docList" class="doc-list"></nav>
+      </aside>
+
+      <main class="reader">
+        <div class="reader-top">
+          <button id="menuButton" class="menu-button" type="button" aria-expanded="false" aria-controls="docList">
+            目录
+          </button>
+          <a id="rawLink" class="raw-link" href="./README.md">查看 md</a>
+        </div>
+
+        <article id="content" class="content" aria-live="polite">
+          <p class="loading">正在载入文档...</p>
+        </article>
+      </main>
+    </div>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>
